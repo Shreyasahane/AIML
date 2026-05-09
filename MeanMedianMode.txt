@@ -1,0 +1,21 @@
+import numpy as np
+import statistics as stats
+
+# Sample data
+data = [12, 15, 12, 19, 21, 23, 25, 23, 22]
+
+# Central Tendency
+mean = np.mean(data)
+median = np.median(data)
+mode = stats.mode(data)
+
+# Dispersion
+variance = np.var(data)
+std_dev = np.std(data)
+
+# Output
+print("Mean:", mean)
+print("Median:", median)
+print("Mode:", mode)
+print("Variance:", variance)
+print("Standard Deviation:", std_dev)
